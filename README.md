@@ -1,22 +1,28 @@
-# Birds, bats, and a rack of amps
+# my random tech projects and hopefully a little art
 
-I built a picture frame that shows me which birds I missed. BirdNET-Go identifies birds by their calls. My version of [**FederFunk**](https://github.com/chiamaslab/federfunk) draws them on color E Ink. If a chickadee keeps calling, its portrait can grow.
+## federfunk naturalist edition
 
-<p align="center">
-  <a href="https://github.com/chiamaslab/federfunk"><img src="https://raw.githubusercontent.com/chiamaslab/federfunk/main/docs/build/shelf.jpg" width="32%" alt="Heard Today on a shelf by the window"></a>
-  <a href="https://chiamaslab.github.io/federfunk/#names"><img src="https://raw.githubusercontent.com/chiamaslab/federfunk/main/docs/build/front.jpg" width="32%" alt="Bird illustrations on the 13.3-inch color E Ink screen"></a>
-  <a href="https://chiamaslab.github.io/federfunk/#frame"><img src="https://raw.githubusercontent.com/chiamaslab/federfunk/main/docs/build/back.jpg" width="32%" alt="ESP32-S3 and battery mounted on the back of the frame"></a>
-</p>
+<a href="https://github.com/chiamaslab/federfunk"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/federfunk/main/docs/build/shelf.jpg" width="19%" alt="FederFunk’s Heard Today frame on a shelf by the window"></a>
 
-[**Build guide**](https://chiamaslab.github.io/federfunk/) · [Demo](https://github.com/chiamaslab/federfunk/blob/main/naturalist/README.md#try-it) · [89 illustrations](https://chiamaslab.github.io/federfunk-artwork/)
+I built a picture frame that shows me the birds that visited today.
 
-## Bats over Ethernet
+BirdNET-Go identifies birds by their calls. My version of [**FederFunk**](https://github.com/chiamaslab/federfunk) draws them on color E Ink. If a chickadee keeps calling, its portrait can grow.
 
-<a href="https://chiamaslab.github.io/federfunk-artwork/#spotted-bat-flight"><img align="right" width="30%" src="https://raw.githubusercontent.com/chiamaslab/federfunk-artwork/main/bats/spotted-bat-flight.png" alt="Spotted bat in flight, an AI-generated illustration from FederFunk Naturalist"></a>
+[**Build guide**](https://chiamaslab.github.io/federfunk/) · [Demo](https://github.com/chiamaslab/federfunk/blob/main/naturalist/README.md#try-it) · [89 illustrations](https://chiamaslab.github.io/federfunk-artwork/) · [Art credits](https://github.com/chiamaslab/federfunk-artwork)
 
-I use an ESP32-P4 to put an [**AudioMoth**](https://github.com/chiamaslab/esp32-p4-audiomoth) ultrasonic microphone on my network. One Ethernet cable carries power out and two audio streams back. I can record the original 384 kHz audio while BirdNET-Go analyzes a 256 kHz stream for bat calls.
+<br clear="right">
 
-[**Hardware**](https://github.com/chiamaslab/esp32-p4-audiomoth#hardware-and-versions) · [Tests](https://github.com/chiamaslab/esp32-p4-audiomoth#recorded-validation-and-limits) · [Art credits](https://github.com/chiamaslab/federfunk-artwork)
+## ethernet ESP32 ultrasonic microphone
+
+<a href="https://github.com/user-attachments/assets/e504ecee-6595-4ecc-b0fe-2d725d8b6163"><img align="right" width="19%" src="https://github.com/user-attachments/assets/e504ecee-6595-4ecc-b0fe-2d725d8b6163" alt="AudioMoth USB microphone wired to the ESP32-P4 Ethernet board"></a>
+
+I use an ESP32-P4 to put an [**AudioMoth**](https://github.com/chiamaslab/esp32-p4-audiomoth) ultrasonic microphone on my network.
+
+One Ethernet cable carries power out and two audio streams back. I can record the original 384 kHz audio while BirdNET-Go analyzes a 256 kHz stream for bat calls.
+
+[**Hardware**](https://github.com/chiamaslab/esp32-p4-audiomoth#hardware-and-versions) · [Tests](https://github.com/chiamaslab/esp32-p4-audiomoth#recorded-validation-and-limits)
+
+<br clear="right">
 
 ## Three zones, one server
 
