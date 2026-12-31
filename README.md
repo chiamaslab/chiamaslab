@@ -48,6 +48,18 @@ From my browser I can download the original, make a smaller MP4 for my phone, or
 
 <br clear="right">
 
+## railway puzzles in your browser
+
+<a href="https://chiamaslab.github.io/opentrainyard-play/"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/OpenTrainyard/main/apps/web/public/og-855d5c63.png" width="19%" alt="OpenTrainyard with a blue train rounding a bend"></a>
+
+How do you get a purple train to the station when you only have a red one and a blue one?
+
+I’ve been working on [**OpenTrainyard**](https://github.com/chiamaslab/OpenTrainyard), a browser game inspired by Matt Rix’s Trainyard. Lay tracks and time the trains to meet. There are 42 puzzles to start with, and you can play offline.
+
+[**Play in your browser**](https://chiamaslab.github.io/opentrainyard-play/) · [Import the original puzzles](https://chiamaslab.github.io/opentrainyard-play/#import) · [Source code](https://github.com/chiamaslab/OpenTrainyard)
+
+<br clear="right">
+
 ## coffee bean experiment
 
 <a href="https://chiamaslab.github.io/CoffeeBeans/"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/coffee-beans.png" width="19%" alt="Two white beans highlighted among 12 black and 12 white beans on the first draw"></a>
