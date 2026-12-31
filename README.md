@@ -38,12 +38,12 @@ Each zone gets its own LXC container, USB sound card, stereo amp, and pair of ce
 
 ## coffee bean experiment
 
-<a href="https://github.com/chiamaslab/CoffeeBeans"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/coffee-beans.png" width="19%" alt="Two white beans highlighted among 12 black and 12 white beans on the first draw"></a>
+<a href="https://chiamaslab.github.io/CoffeeBeans/"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/coffee-beans.png" width="19%" alt="Two white beans highlighted among 12 black and 12 white beans on the first draw"></a>
 
 Can you predict the color of the last bean in the can?
 
 I built [**CoffeeBeans**](https://github.com/chiamaslab/CoffeeBeans) to try it one draw at a time. Draw two beans at random. If they match, put back a white bean. If they differ, put back a black one.
 
-[**Run it locally**](https://github.com/chiamaslab/CoffeeBeans#run) · [Simulation code](https://github.com/chiamaslab/CoffeeBeans/blob/main/simulation.py)
+[**Run in your browser**](https://chiamaslab.github.io/CoffeeBeans/) · [Run locally](https://github.com/chiamaslab/CoffeeBeans#run) · [Python simulation](https://github.com/chiamaslab/CoffeeBeans/blob/main/simulation.py)
 
 <br clear="right">
