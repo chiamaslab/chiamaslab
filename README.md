@@ -14,7 +14,7 @@ BirdNET-Go identifies birds by their calls. My version of [**FederFunk**](https:
 
 ## ethernet ESP32 ultrasonic microphone
 
-<a href="https://github.com/user-attachments/assets/e504ecee-6595-4ecc-b0fe-2d725d8b6163"><img align="right" width="19%" src="https://github.com/user-attachments/assets/e504ecee-6595-4ecc-b0fe-2d725d8b6163" alt="AudioMoth USB microphone wired to the ESP32-P4 Ethernet board"></a>
+<a href="https://raw.githubusercontent.com/chiamaslab/esp32-p4-audiomoth/main/docs/images/audiomoth.jpg"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/esp32-p4-audiomoth/main/docs/images/audiomoth.jpg" alt="AudioMoth USB microphone wired to the ESP32-P4 Ethernet board"></a>
 
 I use an ESP32-P4 to put an [**AudioMoth**](https://github.com/chiamaslab/esp32-p4-audiomoth) ultrasonic USB microphone on my network.
 
