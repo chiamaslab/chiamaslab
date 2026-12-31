@@ -1,6 +1,6 @@
 # my random tech projects and hopefully some art
 
-## federfunk naturalist edition
+## [federfunk naturalist edition](https://github.com/chiamaslab/federfunk)
 
 <a href="https://github.com/chiamaslab/federfunk"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/federfunk/main/docs/build/shelf.jpg" width="19%" alt="FederFunk’s Heard Today frame on a shelf by the window"></a>
 
@@ -12,7 +12,7 @@ BirdNET-Go identifies birds by their calls. My version of [**FederFunk**](https:
 
 <br clear="right">
 
-## ethernet ESP32 ultrasonic microphone
+## [ethernet ESP32 ultrasonic microphone](https://github.com/chiamaslab/esp32-p4-audiomoth)
 
 <a href="https://github.com/chiamaslab/esp32-p4-audiomoth"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/esp32-p4-audiomoth/main/docs/images/audiomoth.jpg" alt="AudioMoth USB microphone wired to the ESP32-P4 Ethernet board"></a>
 
@@ -24,7 +24,7 @@ One Ethernet cable carries power out and audio streams back; BirdNET-Go analyzes
 
 <br clear="right">
 
-## ESP32 cruise control
+## [ESP32 cruise control](https://github.com/chiamaslab/cruise-control)
 
 <a href="https://github.com/chiamaslab/cruise-control"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/cruise-control.svg" alt="Cruise control indicator with a green arrow pointing into a speedometer"></a>
 
@@ -34,7 +34,7 @@ I’m working on an [**ESP32 cruise control**](https://github.com/chiamaslab/cru
 
 <br clear="right">
 
-## nRF to HID
+## [nRF to HID](https://github.com/chiamaslab/nrf_to_hid)
 
 <a href="https://github.com/chiamaslab/nrf_to_hid"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/nrf_to_hid/main/docs/return-key.jpg" width="19%" alt="A Return key floating above a microcontroller"></a>
 
@@ -46,7 +46,7 @@ I’m starting [**nRF to HID**](https://github.com/chiamaslab/nrf_to_hid) with s
 
 <br clear="right">
 
-## multi-room AirPlay 2 audio on Proxmox
+## [multi-room AirPlay 2 audio on Proxmox](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync)
 
 <a href="https://github.com/chiamaslab/proxmox-airplay2-shairport-sync"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/proxmox-airplay2-shairport-sync/main/docs/images/three-zones.jpg" alt="AirPlay from a phone to the amp rack and ceiling speakers in the kitchen, living room, and pool area"></a>
 
@@ -58,7 +58,7 @@ Each zone gets its own LXC container, USB sound card, stereo amp, and pair of ce
 
 <br clear="right">
 
-## video downloads from my NAS
+## [video downloads from my NAS](https://github.com/chiamaslab/retrievarr)
 
 <a href="https://github.com/chiamaslab/retrievarr"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/retrievarr/main/static/logo.svg" width="19%" alt="Retrievarr’s golden retriever carrying a strip of film"></a>
 
@@ -70,7 +70,7 @@ From my browser I can download the original, make a smaller MP4 for my phone, or
 
 <br clear="right">
 
-## railway puzzles in your browser
+## [railway puzzles in your browser](https://github.com/chiamaslab/OpenTrainyard)
 
 <a href="https://github.com/chiamaslab/OpenTrainyard"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/OpenTrainyard/main/apps/web/public/og-855d5c63.png" width="19%" alt="OpenTrainyard with a blue train rounding a bend"></a>
 
@@ -82,7 +82,7 @@ I’ve been working on [**OpenTrainyard**](https://github.com/chiamaslab/OpenTra
 
 <br clear="right">
 
-## coffee bean experiment
+## [coffee bean experiment](https://github.com/chiamaslab/CoffeeBeans)
 
 <a href="https://github.com/chiamaslab/CoffeeBeans"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/coffee-beans.png" width="19%" alt="Two white beans highlighted among 12 black and 12 white beans on the first draw"></a>
 
