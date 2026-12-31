@@ -6,7 +6,7 @@
 
 I built a picture frame that shows me the birds that visited today.
 
-BirdNET-Go identifies birds by their calls. My version of [**FederFunk**](https://github.com/chiamaslab/federfunk) draws them on color E Ink. Birds (and bats) are sized by their number of calls.
+BirdNET-Go identifies birds by their calls. My version of **FederFunk** draws them on color E Ink. Birds (and bats) are sized by their number of calls.
 
 [**Build guide**](https://chiamaslab.github.io/federfunk/) · [Demo](https://github.com/chiamaslab/federfunk/blob/main/naturalist/README.md#try-it) · [89 illustrations](https://chiamaslab.github.io/federfunk-artwork/) · [Art credits](https://github.com/chiamaslab/federfunk-artwork)
 
@@ -16,7 +16,7 @@ BirdNET-Go identifies birds by their calls. My version of [**FederFunk**](https:
 
 <a href="https://github.com/chiamaslab/esp32-p4-audiomoth"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/esp32-p4-audiomoth/main/docs/images/audiomoth.jpg" alt="AudioMoth USB microphone wired to the ESP32-P4 Ethernet board"></a>
 
-I use an ESP32-P4 to put an [**AudioMoth**](https://github.com/chiamaslab/esp32-p4-audiomoth) ultrasonic USB microphone on my network.
+I use an ESP32-P4 to put an **AudioMoth** ultrasonic USB microphone on my network.
 
 One Ethernet cable carries power out and audio streams back; BirdNET-Go analyzes a 256 kHz stream for bat calls.
 
@@ -28,7 +28,7 @@ One Ethernet cable carries power out and audio streams back; BirdNET-Go analyzes
 
 <a href="https://github.com/chiamaslab/cruise-control"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/cruise-control.svg" alt="Cruise control indicator with a green arrow pointing into a speedometer"></a>
 
-I’m working on an [**ESP32 cruise control**](https://github.com/chiamaslab/cruise-control) bench prototype for a Toyota Land Cruiser. One relay selects which signals reach the engine computer. They come from the pedal in manual mode and from the board when cruise is engaged.
+I’m working on an **ESP32 cruise control** bench prototype for a Toyota Land Cruiser. One relay selects which signals reach the engine computer. They come from the pedal in manual mode and from the board when cruise is engaged.
 
 [**Pedal and relay diagram**](https://github.com/chiamaslab/cruise-control#how-the-pedal-signals-reach-the-engine-computer) · [How it holds speed](https://github.com/chiamaslab/cruise-control#how-cruise-control-holds-speed) · [Schematics](https://github.com/chiamaslab/cruise-control#schematics-and-board-layout)
 
@@ -40,7 +40,7 @@ I’m working on an [**ESP32 cruise control**](https://github.com/chiamaslab/cru
 
 What happens when `main()` returns on a microcontroller?
 
-I’m starting [**nRF to HID**](https://github.com/chiamaslab/nrf_to_hid) with six lines of C. The main thread ends and Zephyr keeps running. It builds for the nRF52840 DK, but it doesn’t send HID reports yet.
+I’m starting **nRF to HID** with six lines of C. The main thread ends and Zephyr keeps running. It builds for the nRF52840 DK, but it doesn’t send HID reports yet.
 
 [**Boot diagram**](https://github.com/chiamaslab/nrf_to_hid#what-happens-at-boot) · [Build instructions](https://github.com/chiamaslab/nrf_to_hid#build-for-the-nrf52840-dk) · [Source](https://github.com/chiamaslab/nrf_to_hid/blob/main/src/main.c)
 
@@ -50,7 +50,7 @@ I’m starting [**nRF to HID**](https://github.com/chiamaslab/nrf_to_hid) with s
 
 <a href="https://github.com/chiamaslab/proxmox-airplay2-shairport-sync"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/proxmox-airplay2-shairport-sync/main/docs/images/three-zones.jpg" alt="AirPlay from a phone to the amp rack and ceiling speakers in the kitchen, living room, and pool area"></a>
 
-I run three [**AirPlay 2 receivers**](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync) on one Proxmox server.
+I run three **AirPlay 2 receivers** on one Proxmox server.
 
 Each zone gets its own LXC container, USB sound card, stereo amp, and pair of ceiling speakers.
 
@@ -62,7 +62,7 @@ Each zone gets its own LXC container, USB sound card, stereo amp, and pair of ce
 
 <a href="https://github.com/chiamaslab/retrievarr"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/retrievarr/main/static/logo.svg" width="19%" alt="Retrievarr’s golden retriever carrying a strip of film"></a>
 
-I built [**Retrievarr**](https://github.com/chiamaslab/retrievarr) to grab videos from my NAS without having to convert them ahead of time.
+I built **Retrievarr** to grab videos from my NAS without having to convert them ahead of time.
 
 From my browser I can download the original, make a smaller MP4 for my phone, or take just the audio. FFmpeg converts the file as it downloads.
 
@@ -76,7 +76,7 @@ From my browser I can download the original, make a smaller MP4 for my phone, or
 
 How do you get a purple train to the station when you only have a red one and a blue one?
 
-I’ve been working on [**OpenTrainyard**](https://github.com/chiamaslab/OpenTrainyard), a browser game inspired by Matt Rix’s Trainyard. Lay tracks and time the trains to meet. There are 42 puzzles to start with, and you can play offline.
+I’ve been working on **OpenTrainyard**, a browser game inspired by Matt Rix’s Trainyard. Lay tracks and time the trains to meet. There are 42 puzzles to start with, and you can play offline.
 
 [**Play in your browser**](https://chiamaslab.github.io/opentrainyard-play/) · [Import the original puzzles](https://chiamaslab.github.io/opentrainyard-play/#import) · [Source code](https://github.com/chiamaslab/OpenTrainyard)
 
@@ -88,7 +88,7 @@ I’ve been working on [**OpenTrainyard**](https://github.com/chiamaslab/OpenTra
 
 Can you predict the color of the last bean in the can?
 
-I built [**CoffeeBeans**](https://github.com/chiamaslab/CoffeeBeans) to try it one draw at a time. Draw two beans at random. If they match, put back a white bean. If they differ, put back a black one.
+I built **CoffeeBeans** to try it one draw at a time. Draw two beans at random. If they match, put back a white bean. If they differ, put back a black one.
 
 [**Run in your browser**](https://chiamaslab.github.io/CoffeeBeans/) · [Run locally](https://github.com/chiamaslab/CoffeeBeans#run) · [Python simulation](https://github.com/chiamaslab/CoffeeBeans/blob/main/simulation.py)
 
