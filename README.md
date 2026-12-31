@@ -24,10 +24,12 @@ One Ethernet cable carries power out and two audio streams back. I can record th
 
 <br clear="right">
 
-## Three zones, one server
+## multi-room AirPlay 2 on Proxmox
 
-I can restart the kitchen without interrupting a song on the patio. My [**AirPlay 2 setup**](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync) runs one Linux container per zone on Proxmox. Each gets its own USB sound card, stereo amp, and pair of ceiling speakers.
+<a href="https://github.com/chiamaslab/proxmox-airplay2-shairport-sync#how-the-audio-gets-there"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/proxmox-airplay2-shairport-sync/main/docs/images/three-zones.jpg" alt="AirPlay from a phone to the amp rack and ceiling speakers in the kitchen, living room, and pool area"></a>
 
-[![AirPlay from a phone to the amp rack and ceiling speakers in the kitchen, living room, and pool area](https://raw.githubusercontent.com/chiamaslab/proxmox-airplay2-shairport-sync/main/docs/images/three-zones.jpg)](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync#how-the-audio-gets-there)
+I run three [**AirPlay 2 receivers**](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync) on one Proxmox server.
 
-[**Build one zone**](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync/blob/main/docs/setup.md) · [My setup](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync/blob/main/docs/original.md)
+Each zone gets its own LXC container, USB sound card, stereo amp, and pair of ceiling speakers.
+
+[**Build one zone**](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync/blob/main/docs/setup.md) · [My three-zone configuration](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync/blob/main/docs/original.md)
