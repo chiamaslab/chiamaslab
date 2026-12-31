@@ -1,5 +1,17 @@
 # my random tech projects and hopefully some art
 
+## [ReadBack · local dictation for macOS](https://github.com/chiamaslab/ReadBack)
+
+<a href="https://github.com/chiamaslab/ReadBack"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/ReadBack/main/docs/readback-icon.png" alt="ReadBack’s teal app icon with a waveform above a list item"></a>
+
+I built **ReadBack** so I can call out measurements or GPIO connections while my hands are busy.
+
+It transcribes on my Mac. I can stop, check the rows, dictate a few more, then export the whole list as one CSV. It also handles expenses and dated clinical timelines.
+
+[**Build on a Mac**](https://github.com/chiamaslab/ReadBack#try-it-on-a-mac) · [Dictation examples](https://github.com/chiamaslab/ReadBack#dictate-a-list) · [CSV export](https://github.com/chiamaslab/ReadBack#export-or-copy)
+
+<br clear="right">
+
 ## [federfunk naturalist edition](https://github.com/chiamaslab/federfunk)
 
 <a href="https://github.com/chiamaslab/federfunk"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/federfunk/main/docs/build/shelf.jpg" width="19%" alt="FederFunk’s Heard Today frame on a shelf by the window"></a>
