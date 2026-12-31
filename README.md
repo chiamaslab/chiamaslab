@@ -14,7 +14,7 @@ BirdNET-Go identifies birds by their calls. My version of [**FederFunk**](https:
 
 ## ethernet ESP32 ultrasonic microphone
 
-<a href="https://raw.githubusercontent.com/chiamaslab/esp32-p4-audiomoth/main/docs/images/audiomoth.jpg"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/esp32-p4-audiomoth/main/docs/images/audiomoth.jpg" alt="AudioMoth USB microphone wired to the ESP32-P4 Ethernet board"></a>
+<a href="https://github.com/chiamaslab/esp32-p4-audiomoth"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/esp32-p4-audiomoth/main/docs/images/audiomoth.jpg" alt="AudioMoth USB microphone wired to the ESP32-P4 Ethernet board"></a>
 
 I use an ESP32-P4 to put an [**AudioMoth**](https://github.com/chiamaslab/esp32-p4-audiomoth) ultrasonic USB microphone on my network.
 
@@ -26,7 +26,7 @@ One Ethernet cable carries power out and audio streams back; BirdNET-Go analyzes
 
 ## ESP32 cruise control
 
-<a href="https://github.com/chiamaslab/cruise-control/blob/main/board%20design/pedal-signal-path.svg"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/cruise-control.svg" alt="Cruise control indicator with a green arrow pointing into a speedometer"></a>
+<a href="https://github.com/chiamaslab/cruise-control"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/cruise-control.svg" alt="Cruise control indicator with a green arrow pointing into a speedometer"></a>
 
 I’m working on an [**ESP32 cruise control**](https://github.com/chiamaslab/cruise-control) bench prototype for a Toyota Land Cruiser. One relay selects which signals reach the engine computer. They come from the pedal in manual mode and from the board when cruise is engaged.
 
@@ -48,7 +48,7 @@ I’m starting [**nRF to HID**](https://github.com/chiamaslab/nrf_to_hid) with s
 
 ## multi-room AirPlay 2 audio on Proxmox
 
-<a href="https://github.com/chiamaslab/proxmox-airplay2-shairport-sync#how-the-audio-gets-there"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/proxmox-airplay2-shairport-sync/main/docs/images/three-zones.jpg" alt="AirPlay from a phone to the amp rack and ceiling speakers in the kitchen, living room, and pool area"></a>
+<a href="https://github.com/chiamaslab/proxmox-airplay2-shairport-sync"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/proxmox-airplay2-shairport-sync/main/docs/images/three-zones.jpg" alt="AirPlay from a phone to the amp rack and ceiling speakers in the kitchen, living room, and pool area"></a>
 
 I run three [**AirPlay 2 receivers**](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync) on one Proxmox server.
 
@@ -72,7 +72,7 @@ From my browser I can download the original, make a smaller MP4 for my phone, or
 
 ## railway puzzles in your browser
 
-<a href="https://chiamaslab.github.io/opentrainyard-play/"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/OpenTrainyard/main/apps/web/public/og-855d5c63.png" width="19%" alt="OpenTrainyard with a blue train rounding a bend"></a>
+<a href="https://github.com/chiamaslab/OpenTrainyard"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/OpenTrainyard/main/apps/web/public/og-855d5c63.png" width="19%" alt="OpenTrainyard with a blue train rounding a bend"></a>
 
 How do you get a purple train to the station when you only have a red one and a blue one?
 
@@ -84,7 +84,7 @@ I’ve been working on [**OpenTrainyard**](https://github.com/chiamaslab/OpenTra
 
 ## coffee bean experiment
 
-<a href="https://chiamaslab.github.io/CoffeeBeans/"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/coffee-beans.png" width="19%" alt="Two white beans highlighted among 12 black and 12 white beans on the first draw"></a>
+<a href="https://github.com/chiamaslab/CoffeeBeans"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/coffee-beans.png" width="19%" alt="Two white beans highlighted among 12 black and 12 white beans on the first draw"></a>
 
 Can you predict the color of the last bean in the can?
 
