@@ -36,6 +36,18 @@ I’m working on an [**ESP32 cruise control**](https://github.com/chiamaslab/cru
 
 <br clear="right">
 
+## nRF to HID
+
+<a href="https://github.com/chiamaslab/nrf_to_hid"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/nrf_to_hid/main/docs/return-key.jpg" width="19%" alt="A Return key floating above a microcontroller"></a>
+
+What happens when `main()` returns on a microcontroller?
+
+I’m starting [**nRF to HID**](https://github.com/chiamaslab/nrf_to_hid) with six lines of C. The main thread ends and Zephyr keeps running. It builds for the nRF52840 DK, but it doesn’t send HID reports yet.
+
+[**Boot diagram**](https://github.com/chiamaslab/nrf_to_hid#what-happens-at-boot) · [Build instructions](https://github.com/chiamaslab/nrf_to_hid#build-for-the-nrf52840-dk) · [Source](https://github.com/chiamaslab/nrf_to_hid/blob/main/src/main.c)
+
+<br clear="right">
+
 ## multi-room AirPlay 2 audio on Proxmox
 
 <a href="https://github.com/chiamaslab/proxmox-airplay2-shairport-sync#how-the-audio-gets-there"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/proxmox-airplay2-shairport-sync/main/docs/images/three-zones.jpg" alt="AirPlay from a phone to the amp rack and ceiling speakers in the kitchen, living room, and pool area"></a>
