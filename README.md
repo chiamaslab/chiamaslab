@@ -36,6 +36,18 @@ Each zone gets its own LXC container, USB sound card, stereo amp, and pair of ce
 
 <br clear="right">
 
+## video downloads from my NAS
+
+<a href="https://github.com/chiamaslab/retrievarr"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/retrievarr/main/static/logo.svg" width="19%" alt="Retrievarr’s golden retriever carrying a strip of film"></a>
+
+I built [**Retrievarr**](https://github.com/chiamaslab/retrievarr) to grab videos from my NAS without having to convert them ahead of time.
+
+From my browser I can download the original, make a smaller MP4 for my phone, or take just the audio. FFmpeg converts the file as it downloads.
+
+[**Quick start**](https://github.com/chiamaslab/retrievarr#quick-start) · [Screenshots](https://github.com/chiamaslab/retrievarr#download-options) · [Hardware acceleration](https://github.com/chiamaslab/retrievarr/blob/main/docs/configuration.md#hardware-acceleration)
+
+<br clear="right">
+
 ## coffee bean experiment
 
 <a href="https://chiamaslab.github.io/CoffeeBeans/"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/coffee-beans.png" width="19%" alt="Two white beans highlighted among 12 black and 12 white beans on the first draw"></a>
