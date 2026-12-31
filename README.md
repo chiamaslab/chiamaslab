@@ -34,15 +34,15 @@ I’m working on an **ESP32 cruise control** bench prototype for a Toyota Land C
 
 <br clear="right">
 
-## [nRF to HID](https://github.com/chiamaslab/nrf_to_hid)
+## [nRF to HID · wireless SNES controller](https://github.com/chiamaslab/nrf_to_hid)
 
-<a href="https://github.com/chiamaslab/nrf_to_hid"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/nrf_to_hid/main/docs/return-key.jpg" width="19%" alt="A Return key floating above a microcontroller"></a>
+<a href="https://github.com/chiamaslab/nrf_to_hid"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/nrf_to_hid/main/docs/snes-gamepad.jpg" width="19%" alt="SNES controller with an exposed circuit board, soldered wires and radio waves"></a>
 
-What happens when `main()` returns on a microcontroller?
+I put a Seeed Studio XIAO nRF52840 inside an SNES controller to make it wireless.
 
-I’m starting **nRF to HID** with six lines of C. The main thread ends and Zephyr keeps running. It builds for the nRF52840 DK, but it doesn’t send HID reports yet.
+It pairs over Bluetooth as **SNES Gamepad 002**. I switched from sending reports continuously to sending one when I press a button, change direction or let go.
 
-[**Boot diagram**](https://github.com/chiamaslab/nrf_to_hid#what-happens-at-boot) · [Build instructions](https://github.com/chiamaslab/nrf_to_hid#build-for-the-nrf52840-dk) · [Source](https://github.com/chiamaslab/nrf_to_hid/blob/main/src/main.c)
+[**Arduino sketch**](https://github.com/chiamaslab/nrf_to_hid/blob/main/SNES_Gamepad/SNES_Gamepad.ino) · [Power test](https://github.com/chiamaslab/nrf_to_hid#power-test) · [Bench photos](https://github.com/chiamaslab/nrf_to_hid#debug-pads-and-probes) · [Changelog](https://github.com/chiamaslab/nrf_to_hid/blob/main/CHANGELOG.md)
 
 <br clear="right">
 
