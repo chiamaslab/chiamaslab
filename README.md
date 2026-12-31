@@ -26,9 +26,7 @@ One Ethernet cable carries power out and audio streams back; BirdNET-Go analyzes
 
 ## ESP32 cruise control
 
-<a href="https://github.com/chiamaslab/cruise-control/blob/main/board%20design/pedal-signal-path.svg"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/cruise-control/main/board%20design/pedal-signal-path.svg" alt="Accelerator pedal, ESP32 board, and relay showing which signals reach the engine computer"></a>
-
-What does the engine computer see when I press **Set**?
+<a href="https://github.com/chiamaslab/cruise-control/blob/main/board%20design/pedal-signal-path.svg"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/cruise-control.svg" alt="Cruise control indicator with a green arrow pointing into a speedometer"></a>
 
 I’m working on an [**ESP32 cruise control**](https://github.com/chiamaslab/cruise-control) bench prototype for a Toyota Land Cruiser. One relay selects which signals reach the engine computer. They come from the pedal in manual mode and from the board when cruise is engaged.
 
