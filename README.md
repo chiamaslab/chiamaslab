@@ -24,6 +24,18 @@ One Ethernet cable carries power out and audio streams back; BirdNET-Go analyzes
 
 <br clear="right">
 
+## ESP32 cruise control
+
+<a href="https://github.com/chiamaslab/cruise-control/blob/main/board%20design/pedal-signal-path.svg"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/cruise-control/main/board%20design/pedal-signal-path.svg" alt="Accelerator pedal, ESP32 board, and relay showing which signals reach the engine computer"></a>
+
+What does the engine computer see when I press **Set**?
+
+I’m working on an [**ESP32 cruise control**](https://github.com/chiamaslab/cruise-control) bench prototype for a Toyota Land Cruiser. One relay selects which signals reach the engine computer. They come from the pedal in manual mode and from the board when cruise is engaged.
+
+[**Pedal and relay diagram**](https://github.com/chiamaslab/cruise-control#how-the-pedal-signals-reach-the-engine-computer) · [How it holds speed](https://github.com/chiamaslab/cruise-control#how-cruise-control-holds-speed) · [Schematics](https://github.com/chiamaslab/cruise-control#schematics-and-board-layout)
+
+<br clear="right">
+
 ## multi-room AirPlay 2 audio on Proxmox
 
 <a href="https://github.com/chiamaslab/proxmox-airplay2-shairport-sync#how-the-audio-gets-there"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/proxmox-airplay2-shairport-sync/main/docs/images/three-zones.jpg" alt="AirPlay from a phone to the amp rack and ceiling speakers in the kitchen, living room, and pool area"></a>
