@@ -1,5 +1,17 @@
 # my random tech projects and hopefully some art
 
+## [ScheduleShuffler · on-call schedules for medical staff](https://github.com/chiamaslab/ScheduleShuffler)
+
+<a href="https://chiamaslab.github.io/ScheduleShuffler/"><img align="right" width="17%" src="https://raw.githubusercontent.com/chiamaslab/ScheduleShuffler/main/docs/icon.svg" alt="Two calendar cards with shuffle arrows"></a>
+
+I wrote **ScheduleShuffler** around 2009 to schedule call for GI fellows. Later I used it in private practice.
+
+Each shift was a card. I used to run several copies on my Mac and hope one found a shuffle that worked. Now you can lock in who takes Christmas, add everyone’s days off and have the browser work out how far apart it can space the shifts.
+
+[**Build a schedule**](https://chiamaslab.github.io/ScheduleShuffler/) · [Request time off](https://chiamaslab.github.io/ScheduleShuffler/request.html) · [How the solver works](https://github.com/chiamaslab/ScheduleShuffler/blob/main/REVIEW.md)
+
+<br clear="right">
+
 ## [ReadBack · local dictation for macOS](https://github.com/chiamaslab/ReadBack)
 
 <a href="https://github.com/chiamaslab/ReadBack"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/ReadBack/main/docs/readback-icon.png" alt="ReadBack’s teal app icon with a waveform above a list item"></a>
