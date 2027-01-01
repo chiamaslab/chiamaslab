@@ -36,6 +36,18 @@ Two PCA9685 boards drive 32 optocouplers. Rev E is on hold while I check how one
 
 <br clear="right">
 
+## [PoolControl ESP · pool and spa automation](https://github.com/chiamaslab/PoolControl-ESP)
+
+<a href="https://github.com/chiamaslab/PoolControl-ESP"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/pool-control.svg" alt="Pool ladder dipping into blue and green waves under the sun"></a>
+
+I built **PoolControl ESP** around an ESP32-S3 to manage pool and spa pumps, heat and lights from a local web page.
+
+The pool and spa each have their own temperature settings. I can start a timed swim and the controller switches back to the standby temperature when the timer runs out.
+
+*Private repository*
+
+<br clear="right">
+
 ## [federfunk naturalist edition](https://github.com/chiamaslab/federfunk)
 
 <a href="https://github.com/chiamaslab/federfunk"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/federfunk/main/docs/build/shelf.jpg" width="19%" alt="FederFunk’s Heard Today frame on a shelf by the window"></a>
@@ -91,6 +103,18 @@ I run three **AirPlay 2 receivers** on one Proxmox server.
 Each zone gets its own LXC container, USB sound card, stereo amp, and pair of ceiling speakers.
 
 [**Build one zone**](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync/blob/main/docs/setup.md) · [My three-zone configuration](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync/blob/main/docs/original.md)
+
+<br clear="right">
+
+## [AntennaBridge · live TV in a browser](https://github.com/chiamaslab/AntennaBridge)
+
+<a href="https://github.com/chiamaslab/AntennaBridge"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/antenna-bridge.svg" alt="A TV screen with a broadcast tower and green radio waves"></a>
+
+I’m building **AntennaBridge** so I can browse channels from several HDHomeRun tuners in one guide and watch live TV in my browser.
+
+A small computer can sit where the antenna gets the best reception. A second computer can handle the video conversion.
+
+*Private repository*
 
 <br clear="right">
 

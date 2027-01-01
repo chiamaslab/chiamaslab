@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 144" width="192" height="144" role="img" aria-labelledby="title">
+  <title id="title">Television with a broadcast tower</title>
+  <rect width="192" height="144" rx="24" fill="#112b41"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#f2f8ff" stroke-width="8">
+      <rect x="22" y="19" width="148" height="94" rx="11"/>
+      <path d="M62 113 50 126M130 113 142 126"/>
+    </g>
+    <g stroke="#52efb0" stroke-width="7">
+      <path d="M65 34a39 39 0 0 0 0 52M127 34a39 39 0 0 1 0 52"/>
+      <path d="M78 46a21 21 0 0 0 0 28M114 46a21 21 0 0 1 0 28"/>
+    </g>
+    <path d="M81 96 96 60 111 96M86 86H106" stroke="#f2f8ff" stroke-width="6"/>
+  </g>
+  <circle cx="96" cy="60" r="8" fill="#52efb0"/>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 144" width="192" height="144" role="img" aria-labelledby="title">
+  <title id="title">Pool ladder and waves in the sun</title>
+  <rect width="192" height="144" rx="24" fill="#112b41"/>
+  <g fill="none" stroke-linecap="round">
+    <path d="M28 40a12 12 0 0 1 24 0v48M74 40a12 12 0 0 1 24 0v48M52 51H98M52 70H98" stroke="#f2f8ff" stroke-width="8"/>
+    <g stroke="#ffca65" stroke-width="5">
+      <path d="M144 22v5M144 67v5M119 47h5M164 47h5M126 29l4 4M158 61l4 4M126 65l4-4M158 33l4-4"/>
+    </g>
+    <path d="M21 94q12.5-12 25 0t25 0 25 0 25 0 25 0 25 0" stroke="#52efb0" stroke-width="8"/>
+    <path d="M21 115q12.5-12 25 0t25 0 25 0 25 0 25 0 25 0" stroke="#5acbff" stroke-width="8"/>
+  </g>
+  <circle cx="144" cy="47" r="13" fill="#ffca65"/>
+</svg>
