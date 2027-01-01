@@ -36,18 +36,6 @@ Two PCA9685 boards drive 32 optocouplers. Rev E is on hold while I check how one
 
 <br clear="right">
 
-## [PoolControl ESP · pool and spa automation](https://github.com/chiamaslab/PoolControl-ESP)
-
-<a href="https://github.com/chiamaslab/PoolControl-ESP"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/pool-control.svg" alt="Pool ladder dipping into blue and green waves under the sun"></a>
-
-I built **PoolControl ESP** around an ESP32-S3 to manage pool and spa pumps, heat and lights from a local web page.
-
-The pool and spa each have their own temperature settings. I can start a timed swim and the controller switches back to the standby temperature when the timer runs out.
-
-*Private repository*
-
-<br clear="right">
-
 ## [federfunk naturalist edition](https://github.com/chiamaslab/federfunk)
 
 <a href="https://github.com/chiamaslab/federfunk"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/federfunk/main/docs/build/shelf.jpg" width="19%" alt="FederFunk’s Heard Today frame on a shelf by the window"></a>
@@ -106,18 +94,6 @@ Each zone gets its own LXC container, USB sound card, stereo amp, and pair of ce
 
 <br clear="right">
 
-## [AntennaBridge · live TV in a browser](https://github.com/chiamaslab/AntennaBridge)
-
-<a href="https://github.com/chiamaslab/AntennaBridge"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/antenna-bridge.svg" alt="A TV screen with a broadcast tower and green radio waves"></a>
-
-I’m building **AntennaBridge** so I can browse channels from several HDHomeRun tuners in one guide and watch live TV in my browser.
-
-A small computer can sit where the antenna gets the best reception. A second computer can handle the video conversion.
-
-*Private repository*
-
-<br clear="right">
-
 ## [video downloads from my NAS](https://github.com/chiamaslab/retrievarr)
 
 <a href="https://github.com/chiamaslab/retrievarr"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/retrievarr/main/static/logo.svg" width="19%" alt="Retrievarr’s golden retriever carrying a strip of film"></a>
@@ -151,5 +127,25 @@ Can you predict the color of the last bean in the can?
 I built **CoffeeBeans** to try it one draw at a time. Draw two beans at random. If they match, put back a white bean. If they differ, put back a black one.
 
 [**Run in your browser**](https://chiamaslab.github.io/CoffeeBeans/) · [Run locally](https://github.com/chiamaslab/CoffeeBeans#run) · [Python simulation](https://github.com/chiamaslab/CoffeeBeans/blob/main/simulation.py)
+
+<br clear="right">
+
+## Private projects
+
+### [PoolControl ESP · pool and spa automation](https://github.com/chiamaslab/PoolControl-ESP)
+
+<a href="https://github.com/chiamaslab/PoolControl-ESP"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/pool-control.svg" alt="Pool ladder dipping into blue and green waves under the sun"></a>
+
+I built **PoolControl ESP** around an ESP32-S3 to manage pool and spa pumps, heat and lights from a local web page.
+
+The pool and spa each have their own temperature settings. I can start a timed swim and the controller switches back to the standby temperature when the timer runs out.
+
+<br clear="right">
+
+### [AntennaBridge · live TV in a browser](https://github.com/chiamaslab/AntennaBridge)
+
+<a href="https://github.com/chiamaslab/AntennaBridge"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/chiamaslab/main/assets/antenna-bridge.svg" alt="A TV screen with a broadcast tower and green radio waves"></a>
+
+**AntennaBridge** brings channels from several HDHomeRun tuners into one guide. I can watch live TV in my browser and use WireGuard or Tailscale to stream my local over-the-air channels from anywhere.
 
 <br clear="right">
