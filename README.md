@@ -4,11 +4,53 @@
 
 <a href="https://github.com/chiamaslab/ScheduleShuffler"><img align="right" width="17%" src="https://raw.githubusercontent.com/chiamaslab/ScheduleShuffler/main/docs/icon.svg" alt="Two calendar cards with shuffle arrows"></a>
 
-**ScheduleShuffler** builds on-call schedules for doctors and other providers, from single nights to full weeks. Technicians and plumbers can use it to rotate after-hours coverage, too.
+I wrote the first version around 2009 to schedule fellows for call. I’d run several copies on my Mac and hope one found a workable schedule. Sometimes it took tens of millions of iterations. Now **ScheduleShuffler** runs entirely in your browser and often finds a solution in a few seconds.
 
 Lock in who covers Thanksgiving, mark everyone’s days off, and set the minimum break between shifts. Choose how many shifts each person takes or let the app divide them as evenly as possible.
 
 [**Build a schedule**](https://chiamaslab.github.io/ScheduleShuffler/) · [Request time off](https://chiamaslab.github.io/ScheduleShuffler/request.html) · [How the solver works](https://github.com/chiamaslab/ScheduleShuffler/blob/main/REVIEW.md)
+
+<br clear="right">
+
+## [FederFunk · Naturalist Edition](https://github.com/chiamaslab/federfunk)
+
+<a href="https://github.com/chiamaslab/federfunk"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/federfunk/main/docs/build/shelf.jpg" width="19%" alt="FederFunk’s Heard Today frame on a shelf by the window"></a>
+
+**FederFunk** is a color E Ink picture frame that shows which birds and bats BirdNET-Go heard today. The more calls it detects from a species, the larger that species appears in the picture.
+
+[**Browse 89 illustrations**](https://chiamaslab.github.io/federfunk-artwork/) · [Build guide](https://chiamaslab.github.io/federfunk/) · [Run locally](https://github.com/chiamaslab/federfunk/blob/main/naturalist/README.md#try-it) · [Art credits](https://github.com/chiamaslab/federfunk-artwork/blob/main/CREDITS.txt)
+
+<br clear="right">
+
+## [ESP32 ultrasonic microphone over Ethernet](https://github.com/chiamaslab/esp32-p4-audiomoth)
+
+<a href="https://github.com/chiamaslab/esp32-p4-audiomoth"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/esp32-p4-audiomoth/main/docs/images/audiomoth.jpg" alt="AudioMoth USB microphone wired to the ESP32-P4 Ethernet board"></a>
+
+An ESP32-P4 streams audio from an **AudioMoth** ultrasonic USB microphone over Ethernet. The same cable powers the board and carries the 256 kHz audio stream back to BirdNET-Go for bat call detection.
+
+[**Hardware**](https://github.com/chiamaslab/esp32-p4-audiomoth#hardware-and-versions) · [Tests](https://github.com/chiamaslab/esp32-p4-audiomoth#recorded-validation-and-limits)
+
+<br clear="right">
+
+## [ReadBack · local dictation for macOS](https://github.com/chiamaslab/ReadBack)
+
+<a href="https://github.com/chiamaslab/ReadBack"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/ReadBack/main/docs/readback-icon.png" alt="ReadBack’s teal app icon with a waveform above a list item"></a>
+
+**ReadBack** turns spoken measurements, GPIO connections, expenses, or dated clinical events into rows of a table. It transcribes speech locally on a Mac.
+
+Pause to check the rows, dictate a few more, then export the whole list as a CSV file.
+
+[**Build on a Mac**](https://github.com/chiamaslab/ReadBack#try-it-on-a-mac) · [Dictation examples](https://github.com/chiamaslab/ReadBack#dictate-a-list) · [CSV export](https://github.com/chiamaslab/ReadBack#export-or-copy)
+
+<br clear="right">
+
+## [multi-room AirPlay 2 audio on Proxmox](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync)
+
+<a href="https://github.com/chiamaslab/proxmox-airplay2-shairport-sync"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/proxmox-airplay2-shairport-sync/main/docs/images/three-zones.jpg" alt="AirPlay from a phone to the amp rack and ceiling speakers in the kitchen, living room, and pool area"></a>
+
+One Proxmox server runs three **AirPlay 2 receivers**, one for each listening zone. Each zone has its own LXC container, USB sound card, stereo amplifier, and pair of ceiling speakers.
+
+[**Build one zone**](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync/blob/main/docs/setup.md) · [Three-zone example](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync/blob/main/docs/original.md)
 
 <br clear="right">
 
@@ -60,18 +102,6 @@ In the current design, a relay switches the computer’s input from the accelera
 
 <br clear="right">
 
-## [ReadBack · local dictation for macOS](https://github.com/chiamaslab/ReadBack)
-
-<a href="https://github.com/chiamaslab/ReadBack"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/ReadBack/main/docs/readback-icon.png" alt="ReadBack’s teal app icon with a waveform above a list item"></a>
-
-**ReadBack** turns spoken measurements, GPIO connections, expenses, or dated clinical events into rows of a table. It transcribes speech locally on a Mac.
-
-Pause to check the rows, dictate a few more, then export the whole list as a CSV file.
-
-[**Build on a Mac**](https://github.com/chiamaslab/ReadBack#try-it-on-a-mac) · [Dictation examples](https://github.com/chiamaslab/ReadBack#dictate-a-list) · [CSV export](https://github.com/chiamaslab/ReadBack#export-or-copy)
-
-<br clear="right">
-
 ## [Retrievarr · video downloads and conversion](https://github.com/chiamaslab/retrievarr)
 
 <a href="https://github.com/chiamaslab/retrievarr"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/retrievarr/main/static/logo.svg" width="19%" alt="Retrievarr’s golden retriever carrying a strip of film"></a>
@@ -93,36 +123,6 @@ Can you predict the color of the last bean in the can?
 **CoffeeBeans** lets you test your prediction one draw at a time. Draw two beans at random. If they match, put back a white bean. If they differ, put back a black one.
 
 [**Run in your browser**](https://chiamaslab.github.io/CoffeeBeans/) · [Run locally](https://github.com/chiamaslab/CoffeeBeans#run) · [Python simulation](https://github.com/chiamaslab/CoffeeBeans/blob/main/simulation.py)
-
-<br clear="right">
-
-## [ESP32 ultrasonic microphone over Ethernet](https://github.com/chiamaslab/esp32-p4-audiomoth)
-
-<a href="https://github.com/chiamaslab/esp32-p4-audiomoth"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/esp32-p4-audiomoth/main/docs/images/audiomoth.jpg" alt="AudioMoth USB microphone wired to the ESP32-P4 Ethernet board"></a>
-
-An ESP32-P4 streams audio from an **AudioMoth** ultrasonic USB microphone over Ethernet. The same cable powers the board and carries the 256 kHz audio stream back to BirdNET-Go for bat call detection.
-
-[**Hardware**](https://github.com/chiamaslab/esp32-p4-audiomoth#hardware-and-versions) · [Tests](https://github.com/chiamaslab/esp32-p4-audiomoth#recorded-validation-and-limits)
-
-<br clear="right">
-
-## [FederFunk · Naturalist Edition](https://github.com/chiamaslab/federfunk)
-
-<a href="https://github.com/chiamaslab/federfunk"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/federfunk/main/docs/build/shelf.jpg" width="19%" alt="FederFunk’s Heard Today frame on a shelf by the window"></a>
-
-**FederFunk** is a color E Ink picture frame that shows which birds and bats BirdNET-Go heard today. The more calls it detects from a species, the larger that species appears in the picture.
-
-[**Build guide**](https://chiamaslab.github.io/federfunk/) · [Demo](https://github.com/chiamaslab/federfunk/blob/main/naturalist/README.md#try-it) · [89 illustrations](https://chiamaslab.github.io/federfunk-artwork/) · [Art credits](https://github.com/chiamaslab/federfunk-artwork)
-
-<br clear="right">
-
-## [multi-room AirPlay 2 audio on Proxmox](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync)
-
-<a href="https://github.com/chiamaslab/proxmox-airplay2-shairport-sync"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/proxmox-airplay2-shairport-sync/main/docs/images/three-zones.jpg" alt="AirPlay from a phone to the amp rack and ceiling speakers in the kitchen, living room, and pool area"></a>
-
-One Proxmox server runs three **AirPlay 2 receivers**, one for each listening zone. Each zone has its own LXC container, USB sound card, stereo amplifier, and pair of ceiling speakers.
-
-[**Build one zone**](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync/blob/main/docs/setup.md) · [Three-zone example](https://github.com/chiamaslab/proxmox-airplay2-shairport-sync/blob/main/docs/original.md)
 
 <br clear="right">
 
