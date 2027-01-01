@@ -12,6 +12,18 @@ It transcribes on my Mac. I can stop, check the rows, dictate a few more, then e
 
 <br clear="right">
 
+## [Shop32 · an ESP32 dimmer for 32 shop lights](https://github.com/chiamaslab/Shop32)
+
+<a href="https://github.com/chiamaslab/Shop32"><img align="right" width="19%" src="https://raw.githubusercontent.com/chiamaslab/Shop32/main/docs/thumbnail.png" alt="KiCad render of Shop32 with two PWM modules and a narrow Ethernet controller on a DIN rail"></a>
+
+I’ve got 28 lights in my shop. I’m designing **Shop32** to dim each one independently over Ethernet, with four channels to spare.
+
+Two PCA9685 boards drive 32 optocouplers. Rev E is on hold while I check how one channel dims over a long cable.
+
+[**Board design**](https://github.com/chiamaslab/Shop32/tree/main/hardware/rev-e) · [Schematic](https://github.com/chiamaslab/Shop32/blob/main/docs/Schematic.pdf) · [Bench test](https://github.com/chiamaslab/Shop32/tree/main/bench)
+
+<br clear="right">
+
 ## [federfunk naturalist edition](https://github.com/chiamaslab/federfunk)
 
 <a href="https://github.com/chiamaslab/federfunk"><img align="right" src="https://raw.githubusercontent.com/chiamaslab/federfunk/main/docs/build/shelf.jpg" width="19%" alt="FederFunk’s Heard Today frame on a shelf by the window"></a>
